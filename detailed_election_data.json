@@ -1,0 +1,4059 @@
+{
+  "posts": [
+    {
+      "name": "School Captain",
+      "candidates": [
+        {
+          "name": "Mariyam Luyoona Hussain",
+          "class": "12 Yunus",
+          "academic_score": 84.0,
+          "academic_percentage": 40.0,
+          "cca_score": 15,
+          "cca_percentage": 10.0,
+          "votes": 156,
+          "vote_percentage": 9.14,
+          "total_score": 83.9,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Hawwa Mishka Ali",
+          "class": "11 Einstein",
+          "academic_score": 94.0,
+          "academic_percentage": 39.2,
+          "cca_score": 15,
+          "cca_percentage": 10.0,
+          "votes": 100,
+          "vote_percentage": 5.86,
+          "total_score": 78.9,
+          "rank": 2,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Deputy School Captain (Girls)",
+      "candidates": [
+        {
+          "name": "Hawwa Mishka Ali",
+          "class": "11 Einstein",
+          "academic_score": 94.0,
+          "academic_percentage": 39.2,
+          "cca_score": 15,
+          "cca_percentage": 10.0,
+          "votes": 43,
+          "vote_percentage": 2.52,
+          "total_score": 75.6,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Aishath Naura Ibrahim",
+          "class": "11 Einstein",
+          "academic_score": 85.0,
+          "academic_percentage": 35.4,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 16,
+          "vote_percentage": 0.94,
+          "total_score": 72.3,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aishath Eshal Ahmed",
+          "class": "11 Einstein",
+          "academic_score": 81.0,
+          "academic_percentage": 33.8,
+          "cca_score": 13,
+          "cca_percentage": 8.7,
+          "votes": 77,
+          "vote_percentage": 4.51,
+          "total_score": 70.9,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Sumayya Binth Hashim Hussain",
+          "class": "10 Mendel",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 49,
+          "vote_percentage": 2.87,
+          "total_score": 69.8,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Ramsha Abdulla Nash-Ath",
+          "class": "10 Curie",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 27,
+          "vote_percentage": 1.58,
+          "total_score": 67.4,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Aishath Ainee Anil",
+          "class": "10 Mendel",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 17,
+          "vote_percentage": 1.0,
+          "total_score": 66.8,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Aanaa Binthi Ali",
+          "class": "10 Mendel",
+          "academic_score": 81.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 13,
+          "vote_percentage": 0.76,
+          "total_score": 66.5,
+          "rank": 7,
+          "status": ""
+        },
+        {
+          "name": "Aminath Laana Binth Ismail Riza",
+          "class": "10 Mendel",
+          "academic_score": 79.0,
+          "academic_percentage": 20.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 14,
+          "vote_percentage": 0.82,
+          "total_score": 56.5,
+          "rank": 8,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Deputy School Captain (Boys)",
+      "candidates": [
+        {
+          "name": "Adam Ahyaan Thollath",
+          "class": "10 Mendel",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": "Selected"
+        }
+      ]
+    },
+    {
+      "name": "School Activities Captain",
+      "candidates": [
+        {
+          "name": "Hawwa Mishka Ali",
+          "class": "11 Einstein",
+          "academic_score": 94.0,
+          "academic_percentage": 39.2,
+          "cca_score": 15,
+          "cca_percentage": 10.0,
+          "votes": 39,
+          "vote_percentage": 2.29,
+          "total_score": 75.4,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Aishath Naura Ibrahim",
+          "class": "11 Einstein",
+          "academic_score": 85.0,
+          "academic_percentage": 35.4,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 17,
+          "vote_percentage": 1.0,
+          "total_score": 71.3,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Sumayya Binth Hashim Hussain",
+          "class": "10 Mendel",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 43,
+          "vote_percentage": 2.52,
+          "total_score": 69.5,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Aishath Eshal Ahmed",
+          "class": "11 Einstein",
+          "academic_score": 81.0,
+          "academic_percentage": 33.8,
+          "cca_score": 13,
+          "cca_percentage": 8.7,
+          "votes": 52,
+          "vote_percentage": 3.05,
+          "total_score": 69.5,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Ramsha Abdulla Nash-Ath",
+          "class": "10 Curie",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 26,
+          "vote_percentage": 1.52,
+          "total_score": 67.3,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Aishath Rifasha Naushad",
+          "class": "11 Smith",
+          "academic_score": 77.0,
+          "academic_percentage": 32.1,
+          "cca_score": 15,
+          "cca_percentage": 10.0,
+          "votes": 33,
+          "vote_percentage": 1.93,
+          "total_score": 66.5,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Aanaa Binthi Ali",
+          "class": "10 Mendel",
+          "academic_score": 81.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 13,
+          "vote_percentage": 0.76,
+          "total_score": 65.7,
+          "rank": 7,
+          "status": ""
+        },
+        {
+          "name": "Aishath Luyoon Hussain Moosa",
+          "class": "10 Curie",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 13,
+          "cca_percentage": 8.7,
+          "votes": 16,
+          "vote_percentage": 0.94,
+          "total_score": 64.4,
+          "rank": 8,
+          "status": ""
+        },
+        {
+          "name": "Aminath Laana Binth Ismail Riza",
+          "class": "10 Mendel",
+          "academic_score": 79.0,
+          "academic_percentage": 20.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 17,
+          "vote_percentage": 1.0,
+          "total_score": 56.7,
+          "rank": 9,
+          "status": ""
+        },
+        {
+          "name": "Adam Ahyaan Thollath",
+          "class": "10 Mendel",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "School Deputy Activities Captain (Boys)",
+      "candidates": [
+        {
+          "name": "Adam Ahyaan Thollath",
+          "class": "10 Mendel",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        },
+        {
+          "name": "Ahmed Aajil Mohamed Fayaz",
+          "class": "12 Yunus",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": "Selected"
+        }
+      ]
+    },
+    {
+      "name": "School Deputy Activities Captain (Girls)",
+      "candidates": [
+        {
+          "name": "Hawwa Mishka Ali",
+          "class": "11 Einstein",
+          "academic_score": 94.0,
+          "academic_percentage": 39.2,
+          "cca_score": 15,
+          "cca_percentage": 10.0,
+          "votes": 48,
+          "vote_percentage": 2.81,
+          "total_score": 73.1,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Sumayya Binth Hashim Hussain",
+          "class": "10 Mendel",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 43,
+          "vote_percentage": 2.52,
+          "total_score": 69.5,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Mariyam Ramsha Abdulla Nash-Ath",
+          "class": "10 Curie",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 25,
+          "vote_percentage": 1.46,
+          "total_score": 67.3,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Aishath Ainee Anil",
+          "class": "10 Mendel",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 17,
+          "vote_percentage": 1.0,
+          "total_score": 66.8,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Aishath Eshal Ahmed",
+          "class": "11 Einstein",
+          "academic_score": 81.0,
+          "academic_percentage": 33.8,
+          "cca_score": 13,
+          "cca_percentage": 8.7,
+          "votes": 51,
+          "vote_percentage": 2.99,
+          "total_score": 66.4,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Aishath Rifasha Naushad",
+          "class": "11 Smith",
+          "academic_score": 77.0,
+          "academic_percentage": 32.1,
+          "cca_score": 15,
+          "cca_percentage": 10.0,
+          "votes": 21,
+          "vote_percentage": 1.23,
+          "total_score": 65.8,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Aanaa Binthi Ali",
+          "class": "10 Mendel",
+          "academic_score": 81.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 13,
+          "vote_percentage": 0.76,
+          "total_score": 65.7,
+          "rank": 7,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Malaak Adam Saeed",
+          "class": "10 Curie",
+          "academic_score": 82.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 10.0,
+          "votes": 8,
+          "vote_percentage": 0.47,
+          "total_score": 65.3,
+          "rank": 8,
+          "status": ""
+        },
+        {
+          "name": "Aishath Luyoon Hussain Moosa",
+          "class": "10 Curie",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 13,
+          "cca_percentage": 8.7,
+          "votes": 16,
+          "vote_percentage": 0.94,
+          "total_score": 64.4,
+          "rank": 9,
+          "status": ""
+        },
+        {
+          "name": "Aminath Laana Binth Ismail Riza",
+          "class": "10 Mendel",
+          "academic_score": 79.0,
+          "academic_percentage": 20.0,
+          "cca_score": 18,
+          "cca_percentage": 12.0,
+          "votes": 14,
+          "vote_percentage": 0.82,
+          "total_score": 55.7,
+          "rank": 10,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodaavah House Captain",
+      "candidates": [
+        {
+          "name": "Mariyam Malaak Adam Saeed",
+          "class": "10 Curie",
+          "academic_score": 82.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 18.0,
+          "votes": 11,
+          "vote_percentage": 2.8,
+          "total_score": 75.6,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Aishath Ainee Anil",
+          "class": "10 Mendel",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 13,
+          "vote_percentage": 3.31,
+          "total_score": 75.1,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aishath Nishya Shakeeb",
+          "class": "11 Einstein",
+          "academic_score": 60.0,
+          "academic_percentage": 20.0,
+          "cca_score": 10,
+          "cca_percentage": 18.0,
+          "votes": 16,
+          "vote_percentage": 4.07,
+          "total_score": 65.8,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Fathimath Zeek Binth Ahmed Hussain",
+          "class": "10 Ford",
+          "academic_score": 62.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 18.0,
+          "votes": 19,
+          "vote_percentage": 4.83,
+          "total_score": 65.1,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Laiba Ahmed Nizam",
+          "class": "",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        },
+        {
+          "name": "Ahmed Aajil Mohamed Fayaz",
+          "class": "",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Bodaavah House Deputy Captain",
+      "candidates": [
+        {
+          "name": "Mariyam Malaak Adam Saeed",
+          "class": "10 Curie",
+          "academic_score": 82.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 16,
+          "vote_percentage": 4.07,
+          "total_score": 73.9,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Aisha Anjal Anees",
+          "class": "9 Galileo",
+          "academic_score": 82.0,
+          "academic_percentage": 30.0,
+          "cca_score": 16,
+          "cca_percentage": 16.0,
+          "votes": 9,
+          "vote_percentage": 2.29,
+          "total_score": 72.1,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Aishath Ainee Anil",
+          "class": "10 Mendel",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 1,
+          "vote_percentage": 0.25,
+          "total_score": 72.0,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Fathimath Zeek Binth Ahmed Hussain",
+          "class": "10 Ford",
+          "academic_score": 62.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 14,
+          "vote_percentage": 3.56,
+          "total_score": 60.8,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Aishath Nishya Shakeeb",
+          "class": "11 Einstein",
+          "academic_score": 60.0,
+          "academic_percentage": 20.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 11,
+          "vote_percentage": 2.8,
+          "total_score": 56.5,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Fathimath Zakaa Abdul Gayyoom",
+          "class": "9 Galileo",
+          "academic_score": 55.0,
+          "academic_percentage": 15.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 8,
+          "vote_percentage": 2.03,
+          "total_score": 51.7,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Laiba Ahmed Nizam",
+          "class": "10 Ford",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        },
+        {
+          "name": "Yuly Sobah Solih",
+          "class": "9 Hodgkin",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Maadhandu House Captain",
+      "candidates": [
+        {
+          "name": "Mariyam Aanaa Binthi Ali",
+          "class": "10 Mendel",
+          "academic_score": 81.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 11,
+          "vote_percentage": 2.36,
+          "total_score": 74.1,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Sumayya Binth Hashim Hussain",
+          "class": "10 Mendel",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 2,
+          "vote_percentage": 0.43,
+          "total_score": 73.4,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Luyoona Hussain",
+          "class": "12 Yunus",
+          "academic_score": 84.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 8,
+          "vote_percentage": 1.71,
+          "total_score": 71.5,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Aishath Rifasha Naushad",
+          "class": "11 Smith",
+          "academic_score": 77.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 1.07,
+          "total_score": 63.5,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Fathimath Naia Naushad",
+          "class": "10 Ford",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 1.07,
+          "total_score": 58.2,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Eashal Khan Adam",
+          "class": "10 Curie",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 7,
+          "vote_percentage": 1.5,
+          "total_score": 58.1,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Aishath Manha Hashim Hussain",
+          "class": "12 Yunus",
+          "academic_score": 59.0,
+          "academic_percentage": 15.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 4,
+          "vote_percentage": 0.86,
+          "total_score": 57.8,
+          "rank": 7,
+          "status": ""
+        },
+        {
+          "name": "Ismail Ibshaar Shafeeq",
+          "class": "11 Einstein",
+          "academic_score": 52.0,
+          "academic_percentage": 15.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 19,
+          "vote_percentage": 4.07,
+          "total_score": 55.9,
+          "rank": 8,
+          "status": ""
+        },
+        {
+          "name": "Aishath Maisoon Khaleel",
+          "class": "12 Yunus",
+          "academic_score": 32.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 0.64,
+          "total_score": 38.7,
+          "rank": 9,
+          "status": ""
+        },
+        {
+          "name": "Aishath Imsha Easa",
+          "class": "12 Newton",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 1.29,
+          "total_score": 38.2,
+          "rank": 10,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Maadhandu House Deputy Captain",
+      "candidates": [
+        {
+          "name": "Livaa Ahmed Shamoon",
+          "class": "9 Galileo",
+          "academic_score": 93.0,
+          "academic_percentage": 30.0,
+          "cca_score": 22,
+          "cca_percentage": 22.0,
+          "votes": 9,
+          "vote_percentage": 1.96,
+          "total_score": 77.3,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Maryam Zalkha Moosa",
+          "class": "9 Gates",
+          "academic_score": 88.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 10,
+          "vote_percentage": 2.17,
+          "total_score": 74.2,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Sumayya Binth Hashim Hussain",
+          "class": "10 Mendel",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 2,
+          "vote_percentage": 0.43,
+          "total_score": 73.4,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Aanaa Binthi Ali",
+          "class": "10 Mendel",
+          "academic_score": 81.0,
+          "academic_percentage": 30.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 4,
+          "vote_percentage": 0.87,
+          "total_score": 72.6,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Maryam Zoha Adam",
+          "class": "9 Hodgkin",
+          "academic_score": 78.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 1,
+          "vote_percentage": 0.22,
+          "total_score": 63.6,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Aishath Rifasha Naushad",
+          "class": "11 Smith",
+          "academic_score": 77.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 1,
+          "vote_percentage": 0.22,
+          "total_score": 62.7,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Fathimath Naia Naushad",
+          "class": "10 Ford",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 7,
+          "vote_percentage": 1.52,
+          "total_score": 58.6,
+          "rank": 7,
+          "status": ""
+        },
+        {
+          "name": "Aishath Manha Hashim Hussain",
+          "class": "12 Yunus",
+          "academic_score": 59.0,
+          "academic_percentage": 15.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 7,
+          "vote_percentage": 1.52,
+          "total_score": 58.4,
+          "rank": 8,
+          "status": ""
+        },
+        {
+          "name": "Eashal Khan Adam",
+          "class": "10 Curie",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 7,
+          "vote_percentage": 1.52,
+          "total_score": 58.1,
+          "rank": 9,
+          "status": ""
+        },
+        {
+          "name": "Ismail Ibshaar Shafeeq",
+          "class": "11 Einstein",
+          "academic_score": 52.0,
+          "academic_percentage": 15.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 16,
+          "vote_percentage": 3.48,
+          "total_score": 55.3,
+          "rank": 10,
+          "status": ""
+        },
+        {
+          "name": "Aishath Azha Binthu Ahmed Riza",
+          "class": "9 Hodgkin",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 1,
+          "vote_percentage": 0.22,
+          "total_score": 47.7,
+          "rank": 11,
+          "status": ""
+        },
+        {
+          "name": "Aishath Imsha Easa",
+          "class": "12 Newton",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 0.87,
+          "total_score": 37.8,
+          "rank": 12,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Maaveyru House Captain",
+      "candidates": [
+        {
+          "name": "Shiury Ikram Adam",
+          "class": "10 Ford",
+          "academic_score": 72.0,
+          "academic_percentage": 25.0,
+          "cca_score": 22,
+          "cca_percentage": 22.0,
+          "votes": 16,
+          "vote_percentage": 3.48,
+          "total_score": 74.0,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Zaara Abdulla Nafiz",
+          "class": "11 Einstein",
+          "academic_score": 90.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 11,
+          "vote_percentage": 2.39,
+          "total_score": 71.4,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Hawwa Mishka Ali",
+          "class": "11 Einstein",
+          "academic_score": 94.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 7,
+          "vote_percentage": 1.52,
+          "total_score": 70.4,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Aminath Amshee Ahmed",
+          "class": "10 Curie",
+          "academic_score": 71.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 8,
+          "vote_percentage": 1.74,
+          "total_score": 65.5,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Aishath Leen Ahmed Lirar",
+          "class": "12 Newton",
+          "academic_score": 50.0,
+          "academic_percentage": 15.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 20,
+          "vote_percentage": 4.35,
+          "total_score": 55.8,
+          "rank": 5,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Maaveyru House Deputy Captain",
+      "candidates": [
+        {
+          "name": "Shiury Ikram Adam",
+          "class": "10 Ford",
+          "academic_score": 72.0,
+          "academic_percentage": 25.0,
+          "cca_score": 22,
+          "cca_percentage": 22.0,
+          "votes": 25,
+          "vote_percentage": 5.43,
+          "total_score": 76.0,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Mohamed Zakai Thohir",
+          "class": "9 Hodgkin",
+          "academic_score": 84.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 21,
+          "vote_percentage": 4.57,
+          "total_score": 73.6,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aishath Izvaa Shifan",
+          "class": "9 Galileo",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 16,
+          "vote_percentage": 3.48,
+          "total_score": 61.6,
+          "rank": 3,
+          "status": "Selected"
+        },
+        {
+          "name": "Looth Bin Ibrahim Mahmood",
+          "class": "9 Hodgkin",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Mumbaru House Captain",
+      "candidates": [
+        {
+          "name": "Aishath Eshal Ahmed",
+          "class": "11 Einstein",
+          "academic_score": 81.0,
+          "academic_percentage": 30.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 16,
+          "vote_percentage": 3.48,
+          "total_score": 70.5,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Aishath Luyoon Hussain Moosa",
+          "class": "10 Curie",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 6,
+          "vote_percentage": 1.3,
+          "total_score": 69.1,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aminath Laana Binth Ismail Riza",
+          "class": "10 Mendel",
+          "academic_score": 79.0,
+          "academic_percentage": 25.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 8,
+          "vote_percentage": 1.74,
+          "total_score": 68.4,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Afaa Abdulla Rasheed",
+          "class": "10 Ford",
+          "academic_score": 76.0,
+          "academic_percentage": 25.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 5,
+          "vote_percentage": 1.09,
+          "total_score": 62.9,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Ibrahim Hayyan Hamid",
+          "class": "12 Yunus",
+          "academic_score": 40.0,
+          "academic_percentage": 0.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 24,
+          "vote_percentage": 5.22,
+          "total_score": 41.0,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Ainee Amir Mohamed",
+          "class": "12 Newton",
+          "academic_score": 39.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 1.09,
+          "total_score": 38.5,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Mohamed Azeem",
+          "class": "10 Mendel",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 0.87,
+          "total_score": 36.6,
+          "rank": 7,
+          "status": ""
+        },
+        {
+          "name": "Adam Ahyaan Thollath",
+          "class": "10 Mendel",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Mumbaru House Deputy Captain",
+      "candidates": [
+        {
+          "name": "Aminath Laana Binth Ismail Riza",
+          "class": "10 Mendel",
+          "academic_score": 79.0,
+          "academic_percentage": 25.0,
+          "cca_score": 18,
+          "cca_percentage": 18.0,
+          "votes": 13,
+          "vote_percentage": 2.83,
+          "total_score": 69.5,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Aishath Luyoon Hussain Moosa",
+          "class": "10 Curie",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 7,
+          "vote_percentage": 1.52,
+          "total_score": 69.3,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Shafna Suruhan Mohamed",
+          "class": "9 Galileo",
+          "academic_score": 73.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 0.87,
+          "total_score": 63.5,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Afaa Abdulla Rasheed",
+          "class": "10 Ford",
+          "academic_score": 76.0,
+          "academic_percentage": 25.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 2,
+          "vote_percentage": 0.43,
+          "total_score": 62.3,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Laiha Ahmed Athif",
+          "class": "9 Hodgkin",
+          "academic_score": 71.0,
+          "academic_percentage": 25.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 4,
+          "vote_percentage": 0.87,
+          "total_score": 61.4,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Yoosuf Bin Farhath",
+          "class": "9 Galileo",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 0.65,
+          "total_score": 57.7,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Aminath Reesham Ibrahim",
+          "class": "10 Ford",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 1.09,
+          "total_score": 57.7,
+          "rank": 7,
+          "status": ""
+        },
+        {
+          "name": "Ibrahim Hayyan Hamid",
+          "class": "12 Yunus",
+          "academic_score": 40.0,
+          "academic_percentage": 0.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 20,
+          "vote_percentage": 4.35,
+          "total_score": 40.1,
+          "rank": 8,
+          "status": ""
+        },
+        {
+          "name": "Mohamed Azeem",
+          "class": "10 Mendel",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 10,
+          "vote_percentage": 2.17,
+          "total_score": 37.9,
+          "rank": 9,
+          "status": ""
+        },
+        {
+          "name": "Aminath Aasha Ibrahim",
+          "class": "10 Curie",
+          "academic_score": 42.0,
+          "academic_percentage": 0.0,
+          "cca_score": 13,
+          "cca_percentage": 13.0,
+          "votes": 0,
+          "vote_percentage": 0.0,
+          "total_score": 34.8,
+          "rank": 10,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Media Club President",
+      "candidates": [
+        {
+          "name": "Zaara Abdulla Nafiz",
+          "class": "11 Einstein",
+          "academic_score": 90.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 10.0,
+          "total_score": 79.0,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Aishath Nishya Shakeeb",
+          "class": "11 Einstein",
+          "academic_score": 60.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 12,
+          "vote_percentage": 20.0,
+          "total_score": 78.7,
+          "rank": 2,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Media Club Vice President",
+      "candidates": [
+        {
+          "name": "Yuly Sobah Solih",
+          "class": "9 Hodgkin",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": "Selected"
+        }
+      ]
+    },
+    {
+      "name": "Media Club Secretary",
+      "candidates": [
+        {
+          "name": "Yuly Sobah Solih",
+          "class": "9 Hodgkin",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        },
+        {
+          "name": "Eena Abdulla Amir",
+          "class": "10 Mendel",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": "Selected"
+        }
+      ]
+    },
+    {
+      "name": "Eco Club President",
+      "candidates": [
+        {
+          "name": "Aishath Rifasha Naushad",
+          "class": "11 Smith",
+          "academic_score": 77.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 9.375,
+          "total_score": 71.8,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Afaa Abdulla Rasheed",
+          "class": "10 Ford",
+          "academic_score": 76.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 3.75,
+          "total_score": 67.6,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aishath Maisoon Khaleel",
+          "class": "12 Yunus",
+          "academic_score": 32.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 9.375,
+          "total_score": 47.4,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Ibrahim Hayyan Hamid",
+          "class": "12 Yunus",
+          "academic_score": 40.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 7.5,
+          "total_score": 45.3,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Ahmed Aajil Mohamed Fayaz",
+          "class": "12 Yunus",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Eco Club Vice President",
+      "candidates": [
+        {
+          "name": "Aishath Rifasha Naushad",
+          "class": "11 Smith",
+          "academic_score": 77.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 5.625,
+          "total_score": 68.1,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Afaa Abdulla Rasheed",
+          "class": "10 Ford",
+          "academic_score": 76.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 1,
+          "vote_percentage": 1.875,
+          "total_score": 65.7,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Aminath Reesham Ibrahim",
+          "class": "10 Ford",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 3,
+          "vote_percentage": 5.625,
+          "total_score": 57.2,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Aishath Maisoon Khaleel",
+          "class": "12 Yunus",
+          "academic_score": 32.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 11.25,
+          "total_score": 49.3,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Ibrahim Hayyan Hamid",
+          "class": "12 Yunus",
+          "academic_score": 40.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 5.625,
+          "total_score": 43.4,
+          "rank": 5,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Eco Club Secretary",
+      "candidates": [
+        {
+          "name": "Aishath Rifasha Naushad",
+          "class": "11 Smith",
+          "academic_score": 77.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 5.625,
+          "total_score": 68.1,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Afaa Abdulla Rasheed",
+          "class": "10 Ford",
+          "academic_score": 76.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 3.75,
+          "total_score": 67.6,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aminath Reesham Ibrahim",
+          "class": "10 Ford",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 7,
+          "vote_percentage": 13.125,
+          "total_score": 64.7,
+          "rank": 3,
+          "status": "Selected"
+        },
+        {
+          "name": "Ibrahim Hayyan Hamid",
+          "class": "12 Yunus",
+          "academic_score": 40.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 7.5,
+          "total_score": 45.3,
+          "rank": 4,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "English Club President",
+      "candidates": [
+        {
+          "name": "Aishath Anjum Mohamed",
+          "class": "10 Mendel",
+          "academic_score": 60.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 12.0,
+          "total_score": 70.4,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Fathimath Zakaa Abdul Gayyoom",
+          "class": "9 Galileo",
+          "academic_score": 55.0,
+          "academic_percentage": 15.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 7,
+          "vote_percentage": 14.0,
+          "total_score": 63.7,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aishath Imsha Easa",
+          "class": "12 Newton",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 4.0,
+          "total_score": 40.9,
+          "rank": 3,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "English Club Vice President",
+      "candidates": [
+        {
+          "name": "Maryam Zoha Adam",
+          "class": "9 Hodgkin",
+          "academic_score": 78.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 6.0,
+          "total_score": 69.4,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Afnaan Ali",
+          "class": "9 Galileo",
+          "academic_score": 77.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 4.0,
+          "total_score": 67.7,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Fathimath Zakaa Abdul Gayyoom",
+          "class": "9 Galileo",
+          "academic_score": 55.0,
+          "academic_percentage": 15.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 8,
+          "vote_percentage": 16.0,
+          "total_score": 65.7,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Aishath Anjum Mohamed",
+          "class": "10 Mendel",
+          "academic_score": 60.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 1,
+          "vote_percentage": 2.0,
+          "total_score": 60.4,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Aishath Imsha Easa",
+          "class": "12 Newton",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 1,
+          "vote_percentage": 2.0,
+          "total_score": 38.9,
+          "rank": 5,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "English Club Secretary",
+      "candidates": [
+        {
+          "name": "Afnaan Ali",
+          "class": "9 Galileo",
+          "academic_score": 77.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 7,
+          "vote_percentage": 14.0,
+          "total_score": 77.7,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Maryam Zoha Adam",
+          "class": "9 Hodgkin",
+          "academic_score": 78.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 12.0,
+          "total_score": 75.4,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Aishath Imsha Easa",
+          "class": "12 Newton",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 4.0,
+          "total_score": 40.9,
+          "rank": 3,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Health Club President",
+      "candidates": [
+        {
+          "name": "Aishath Eshal Ahmed",
+          "class": "11 Einstein",
+          "academic_score": 81.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 6.4,
+          "total_score": 75.4,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Aminath Amshee Ahmed",
+          "class": "10 Curie",
+          "academic_score": 71.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 4.3,
+          "total_score": 68.0,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Fathimath Zeek Binth Ahmed Hussain",
+          "class": "10 Ford",
+          "academic_score": 62.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 5.4,
+          "total_score": 62.6,
+          "rank": 3,
+          "status": "Selected"
+        },
+        {
+          "name": "Fathimath Naia Naushad",
+          "class": "10 Ford",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 3.2,
+          "total_score": 60.3,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Ismail Ibshaar Shafeeq",
+          "class": "11 Einstein",
+          "academic_score": 52.0,
+          "academic_percentage": 15.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 10,
+          "vote_percentage": 10.7,
+          "total_score": 59.5,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Laiba Ahmed Nizam",
+          "class": "10 Ford",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Health Club Vice President",
+      "candidates": [
+        {
+          "name": "Aishath Izvaa Shifan",
+          "class": "9 Galileo",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 11,
+          "vote_percentage": 11.8,
+          "total_score": 69.9,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Fathimath Zeek Binth Ahmed Hussain",
+          "class": "10 Ford",
+          "academic_score": 62.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 7,
+          "vote_percentage": 7.5,
+          "total_score": 64.8,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Fathimath Naia Naushad",
+          "class": "10 Ford",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 2.1,
+          "total_score": 59.2,
+          "rank": 3,
+          "status": "Selected"
+        },
+        {
+          "name": "Ismail Ibshaar Shafeeq",
+          "class": "11 Einstein",
+          "academic_score": 52.0,
+          "academic_percentage": 15.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 8,
+          "vote_percentage": 8.6,
+          "total_score": 57.4,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Laiba Ahmed Nizam",
+          "class": "10 Ford",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Health Club Secretary",
+      "candidates": [
+        {
+          "name": "Aishath Izvaa Shifan",
+          "class": "9 Galileo",
+          "academic_score": 69.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 15,
+          "vote_percentage": 16.1,
+          "total_score": 74.2,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Ismail Ibshaar Shafeeq",
+          "class": "11 Einstein",
+          "academic_score": 52.0,
+          "academic_percentage": 15.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 13,
+          "vote_percentage": 13.9,
+          "total_score": 62.7,
+          "rank": 2,
+          "status": "Selected"
+        }
+      ]
+    },
+    {
+      "name": "Islamee Club President",
+      "candidates": [
+        {
+          "name": "Mohamed Zakai Thohir",
+          "class": "9 Hodgkin",
+          "academic_score": 84.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 7.5,
+          "total_score": 76.5,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Maryam Zalkha Moosa",
+          "class": "9 Gates",
+          "academic_score": 88.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 6.3,
+          "total_score": 75.3,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Ramsha Abdulla Nash-Ath",
+          "class": "10 Curie",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 2.5,
+          "total_score": 71.3,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Aishath Ainee Anil",
+          "class": "10 Mendel",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 1,
+          "vote_percentage": 1.3,
+          "total_score": 70.0,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Eashal Khan Adam",
+          "class": "10 Curie",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 5.0,
+          "total_score": 63.6,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Aishath Leen Ahmed Lirar",
+          "class": "12 Newton",
+          "academic_score": 50.0,
+          "academic_percentage": 15.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 6,
+          "vote_percentage": 7.5,
+          "total_score": 51.0,
+          "rank": 6,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Islamee Club Vice President",
+      "candidates": [
+        {
+          "name": "Maryam Zalkha Moosa",
+          "class": "9 Gates",
+          "academic_score": 88.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 9,
+          "vote_percentage": 11.3,
+          "total_score": 80.3,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Mohamed Zakai Thohir",
+          "class": "9 Hodgkin",
+          "academic_score": 84.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 8,
+          "vote_percentage": 10.0,
+          "total_score": 79.0,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aishath Ainee Anil",
+          "class": "10 Mendel",
+          "academic_score": 80.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 1,
+          "vote_percentage": 1.3,
+          "total_score": 70.0,
+          "rank": 3,
+          "status": "Selected"
+        },
+        {
+          "name": "Eashal Khan Adam",
+          "class": "10 Curie",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 7.5,
+          "total_score": 66.1,
+          "rank": 4,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Islamee Club Secretary",
+      "candidates": [
+        {
+          "name": "Maryam Zalkha Moosa",
+          "class": "9 Gates",
+          "academic_score": 88.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 8,
+          "vote_percentage": 10.0,
+          "total_score": 79.0,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Eashal Khan Adam",
+          "class": "10 Curie",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 13,
+          "vote_percentage": 16.3,
+          "total_score": 74.9,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Mohamed Zakai Thohir",
+          "class": "9 Hodgkin",
+          "academic_score": 84.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 3.8,
+          "total_score": 72.8,
+          "rank": 3,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Maths Club President",
+      "candidates": [
+        {
+          "name": "Aminath Aasha Ibrahim",
+          "class": "10 Curie",
+          "academic_score": 42.0,
+          "academic_percentage": 0.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 8,
+          "vote_percentage": 12.6,
+          "total_score": 44.4,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Aiza Ali Athif",
+          "class": "9 Gates",
+          "academic_score": 47.0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 11,
+          "vote_percentage": 17.4,
+          "total_score": 43.0,
+          "rank": 2,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Maths Club Vice President",
+      "candidates": [
+        {
+          "name": "Aminath Aasha Ibrahim",
+          "class": "10 Curie",
+          "academic_score": 42.0,
+          "academic_percentage": 0.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 9,
+          "vote_percentage": 14.2,
+          "total_score": 46.0,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Aiza Ali Athif",
+          "class": "9 Gates",
+          "academic_score": 47.0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 10,
+          "vote_percentage": 15.8,
+          "total_score": 41.4,
+          "rank": 2,
+          "status": "Selected"
+        }
+      ]
+    },
+    {
+      "name": "Maths Club Secretary",
+      "candidates": [
+        {
+          "name": "Aminath Aasha Ibrahim",
+          "class": "10 Curie",
+          "academic_score": 42.0,
+          "academic_percentage": 0.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 9,
+          "vote_percentage": 14.2,
+          "total_score": 46.0,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Aiza Ali Athif",
+          "class": "9 Gates",
+          "academic_score": 47.0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 10,
+          "vote_percentage": 15.8,
+          "total_score": 41.4,
+          "rank": 2,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Science Club President",
+      "candidates": [
+        {
+          "name": "Mariyam Luyoona Hussain",
+          "class": "12 Yunus",
+          "academic_score": 84.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 5.6,
+          "total_score": 75.4,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Malaak Adam Saeed",
+          "class": "10 Curie",
+          "academic_score": 82.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 3.8,
+          "total_score": 73.5,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Aanaa Binthi Ali",
+          "class": "10 Mendel",
+          "academic_score": 81.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 1.9,
+          "total_score": 70.6,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Aminath Laana Binth Ismail Riza",
+          "class": "10 Mendel",
+          "academic_score": 79.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 4.7,
+          "total_score": 68.4,
+          "rank": 4,
+          "status": "Selected"
+        },
+        {
+          "name": "Aishath Manha Hashim Hussain",
+          "class": "12 Yunus",
+          "academic_score": 59.0,
+          "academic_percentage": 15.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 4.7,
+          "total_score": 58.6,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Muhammadh Mikyaal Bin Moosa Rameez",
+          "class": "10 Ford",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 9,
+          "vote_percentage": 8.4,
+          "total_score": 57.4,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Aishath Azha Binthu Ahmed Riza",
+          "class": "9 Hodgkin",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 0,
+          "cca_percentage": 0.0,
+          "votes": 2,
+          "vote_percentage": 1.9,
+          "total_score": 44.3,
+          "rank": 7,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Science Club Vice President",
+      "candidates": [
+        {
+          "name": "Livaa Ahmed Shamoon",
+          "class": "9 Galileo",
+          "academic_score": 93.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 5.6,
+          "total_score": 74.0,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Aishath Luyoon Hussain Moosa",
+          "class": "10 Curie",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 3.8,
+          "total_score": 73.5,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Malaak Adam Saeed",
+          "class": "10 Curie",
+          "academic_score": 82.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 3.8,
+          "total_score": 73.5,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Mariyam Aanaa Binthi Ali",
+          "class": "10 Mendel",
+          "academic_score": 81.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 1,
+          "vote_percentage": 0.9,
+          "total_score": 69.7,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Shiury Ikram Adam",
+          "class": "10 Ford",
+          "academic_score": 72.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 1.9,
+          "total_score": 65.4,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Aminath Laana Binth Ismail Riza",
+          "class": "10 Mendel",
+          "academic_score": 79.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 1,
+          "vote_percentage": 0.9,
+          "total_score": 64.6,
+          "rank": 6,
+          "status": ""
+        },
+        {
+          "name": "Aishath Manha Hashim Hussain",
+          "class": "12 Yunus",
+          "academic_score": 59.0,
+          "academic_percentage": 15.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 5.6,
+          "total_score": 59.5,
+          "rank": 7,
+          "status": "Selected"
+        },
+        {
+          "name": "Muhammadh Mikyaal Bin Moosa Rameez",
+          "class": "10 Ford",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 5,
+          "vote_percentage": 4.7,
+          "total_score": 53.7,
+          "rank": 8,
+          "status": ""
+        },
+        {
+          "name": "Aishath Azha Binthu Ahmed Riza",
+          "class": "9 Hodgkin",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 0,
+          "cca_percentage": 0.0,
+          "votes": 1,
+          "vote_percentage": 0.9,
+          "total_score": 43.4,
+          "rank": 9,
+          "status": ""
+        },
+        {
+          "name": "Imdhaadh Bin Amjadh",
+          "class": "9 Galileo",
+          "academic_score": 48.0,
+          "academic_percentage": 0.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 3,
+          "vote_percentage": 2.8,
+          "total_score": 34.0,
+          "rank": 10,
+          "status": ""
+        },
+        {
+          "name": "Looth Bin Ibrahim Mahmood",
+          "class": "9 Hodgkin",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Science Club Secretary",
+      "candidates": [
+        {
+          "name": "Livaa Ahmed Shamoon",
+          "class": "9 Galileo",
+          "academic_score": 93.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 14,
+          "vote_percentage": 13.1,
+          "total_score": 81.5,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Shiury Ikram Adam",
+          "class": "10 Ford",
+          "academic_score": 72.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 6,
+          "vote_percentage": 5.6,
+          "total_score": 69.1,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aishath Azha Binthu Ahmed Riza",
+          "class": "9 Hodgkin",
+          "academic_score": 67.0,
+          "academic_percentage": 20.0,
+          "cca_score": 0,
+          "cca_percentage": 0.0,
+          "votes": 5,
+          "vote_percentage": 4.7,
+          "total_score": 47.1,
+          "rank": 3,
+          "status": "Selected"
+        },
+        {
+          "name": "Imdhaadh Bin Amjadh",
+          "class": "9 Galileo",
+          "academic_score": 48.0,
+          "academic_percentage": 0.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 7,
+          "vote_percentage": 6.6,
+          "total_score": 37.8,
+          "rank": 4,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Business Club President",
+      "candidates": [
+        {
+          "name": "Aishath Naura Ibrahim",
+          "class": "11 Einstein",
+          "academic_score": 85.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 68.9,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Media Club President",
+      "candidates": [
+        {
+          "name": "Alsan Ali Rasheed",
+          "class": "12 Newton",
+          "academic_score": 40.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 25,
+          "vote_percentage": 19.7,
+          "total_score": 56.3,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Mohamed Azeem",
+          "class": "10 Mendel",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 13,
+          "vote_percentage": 10.3,
+          "total_score": 35.9,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Adam Ahyaan Thollath",
+          "class": "10 Mendel",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Business Club Vice President",
+      "candidates": [
+        {
+          "name": "Shafna Suruhan Mohamed",
+          "class": "9 Galileo",
+          "academic_score": 73.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 10,
+          "vote_percentage": 7.9,
+          "total_score": 70.5,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Abdulla Wildhan Bin Ahmed Sirumee",
+          "class": "10 Mendel",
+          "academic_score": 62.0,
+          "academic_percentage": 20.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 2,
+          "vote_percentage": 1.6,
+          "total_score": 54.0,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Maahil Moosa Hussain",
+          "class": "9 Hodgkin",
+          "academic_score": 41.0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 15,
+          "vote_percentage": 11.8,
+          "total_score": 37.0,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Mohamed Azeem",
+          "class": "10 Mendel",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 8,
+          "vote_percentage": 6.3,
+          "total_score": 32.0,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Ahsan Ali Rasheed",
+          "class": "10 Mendel",
+          "academic_score": 36.0,
+          "academic_percentage": 0.0,
+          "cca_score": 0,
+          "cca_percentage": 0.0,
+          "votes": 3,
+          "vote_percentage": 2.4,
+          "total_score": 22.3,
+          "rank": 5,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Business Club Secretary",
+      "candidates": [
+        {
+          "name": "Laiha Ahmed Athif",
+          "class": "9 Hodgkin",
+          "academic_score": 71.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 10,
+          "vote_percentage": 7.9,
+          "total_score": 70.4,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Shafna Suruhan Mohamed",
+          "class": "9 Galileo",
+          "academic_score": 73.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 7,
+          "vote_percentage": 5.5,
+          "total_score": 68.2,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Abdulla Wildhan Bin Ahmed Sirumee",
+          "class": "10 Mendel",
+          "academic_score": 62.0,
+          "academic_percentage": 20.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 5,
+          "vote_percentage": 3.9,
+          "total_score": 56.4,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Maahil Moosa Hussain",
+          "class": "9 Hodgkin",
+          "academic_score": 41.0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 9,
+          "vote_percentage": 7.1,
+          "total_score": 32.3,
+          "rank": 4,
+          "status": ""
+        },
+        {
+          "name": "Mohamed Azeem",
+          "class": "10 Mendel",
+          "academic_score": 45.0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 1,
+          "vote_percentage": 0.8,
+          "total_score": 26.5,
+          "rank": 5,
+          "status": ""
+        },
+        {
+          "name": "Ahsan Ali Rasheed",
+          "class": "10 Mendel",
+          "academic_score": 36.0,
+          "academic_percentage": 0.0,
+          "cca_score": 0,
+          "cca_percentage": 0.0,
+          "votes": 6,
+          "vote_percentage": 4.7,
+          "total_score": 24.7,
+          "rank": 6,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Art Club President",
+      "candidates": [
+        {
+          "name": "Aisha Anjal Anees",
+          "class": "9 Galileo",
+          "academic_score": 82.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 6.9,
+          "total_score": 75.8,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Adam Amaan Ali",
+          "class": "10 Curie",
+          "academic_score": 52.0,
+          "academic_percentage": 15.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 7,
+          "vote_percentage": 16.2,
+          "total_score": 62.6,
+          "rank": 2,
+          "status": "Selected"
+        },
+        {
+          "name": "Ainee Amir Mohamed",
+          "class": "12 Newton",
+          "academic_score": 39.0,
+          "academic_percentage": 0.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 3,
+          "vote_percentage": 6.9,
+          "total_score": 44.4,
+          "rank": 3,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Art Club Vice President",
+      "candidates": [
+        {
+          "name": "Aisha Anjal Anees",
+          "class": "9 Galileo",
+          "academic_score": 82.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 4,
+          "vote_percentage": 9.2,
+          "total_score": 78.1,
+          "rank": 1,
+          "status": ""
+        },
+        {
+          "name": "Adam Amaan Ali",
+          "class": "10 Curie",
+          "academic_score": 52.0,
+          "academic_percentage": 15.0,
+          "cca_score": 10,
+          "cca_percentage": 10.0,
+          "votes": 9,
+          "vote_percentage": 20.8,
+          "total_score": 67.2,
+          "rank": 2,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Art Club Secretary",
+      "candidates": [
+        {
+          "name": "Aisha Anjal Anees",
+          "class": "9 Galileo",
+          "academic_score": 82.0,
+          "academic_percentage": 30.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 68.9,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Young Fishers Club President",
+      "candidates": [
+        {
+          "name": "Ula Rayyan Easa",
+          "class": "10 Ford",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": "Selected"
+        }
+      ]
+    },
+    {
+      "name": "Young Fishers Club Vice President",
+      "candidates": [
+        {
+          "name": "Ula Rayyan Easa",
+          "class": "10 Ford",
+          "academic_score": 0,
+          "academic_percentage": 0,
+          "cca_score": 0,
+          "cca_percentage": 0,
+          "votes": 0,
+          "vote_percentage": 0,
+          "total_score": 0,
+          "rank": 0,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Traffic Monitors Leader",
+      "candidates": [
+        {
+          "name": "Aminath Amshee Ahmed",
+          "class": "10 Curie",
+          "academic_score": 71.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 21,
+          "vote_percentage": 21.0,
+          "total_score": 84.7,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Aminath Laana Binth Ismail Riza",
+          "class": "10 Curie",
+          "academic_score": 71.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 9,
+          "vote_percentage": 9.0,
+          "total_score": 73.6,
+          "rank": 2,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Traffic Monitors Deputy Leader",
+      "candidates": [
+        {
+          "name": "Aishath Izvaa Shifan",
+          "class": "10 Curie",
+          "academic_score": 61.0,
+          "academic_percentage": 20.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 18,
+          "vote_percentage": 18.0,
+          "total_score": 76.1,
+          "rank": 1,
+          "status": "Selected"
+        },
+        {
+          "name": "Aiza Ali Athif",
+          "class": "9 Gates",
+          "academic_score": 0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 5,
+          "vote_percentage": 5.0,
+          "total_score": 63.7,
+          "rank": 2,
+          "status": ""
+        },
+        {
+          "name": "Aminath Laana Binth Ismail Riza",
+          "class": "10 Curie",
+          "academic_score": 71.0,
+          "academic_percentage": 25.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 2,
+          "vote_percentage": 2.0,
+          "total_score": 69.3,
+          "rank": 3,
+          "status": ""
+        },
+        {
+          "name": "Fathimath Zakaa Abdul Gayyoom",
+          "class": "10 Curie",
+          "academic_score": 51.0,
+          "academic_percentage": 15.0,
+          "cca_score": 15,
+          "cca_percentage": 15.0,
+          "votes": 5,
+          "vote_percentage": 5.0,
+          "total_score": 65.7,
+          "rank": 4,
+          "status": ""
+        }
+      ]
+    },
+    {
+      "name": "Traffic Monitors Secretary",
+      "candidates": [
+        {
+          "name": "Aiza Ali Athif",
+          "class": "9 Gates",
+          "academic_score": 0,
+          "academic_percentage": 0.0,
+          "cca_score": 5,
+          "cca_percentage": 5.0,
+          "votes": 0,
+          "vote_percentage": 0.0,
+          "total_score": 25.7,
+          "rank": 1,
+          "status": ""
+        }
+      ]
+    }
+  ],
+  "raw_votes": {
+    "School Captain": [
+      {
+        "name": "Mariyam Luyoona Hussain",
+        "votes": 156,
+        "academic_percentage": 40.0,
+        "cca_percentage": 10.0,
+        "class": "12 Yunus"
+      },
+      {
+        "name": "Hawwa Mishka Ali",
+        "votes": 100,
+        "academic_percentage": 39.2,
+        "cca_percentage": 10.0,
+        "class": "11 Einstein"
+      }
+    ],
+    "Deputy School Captain (Girls)": [
+      {
+        "name": "Aishath Eshal Ahmed",
+        "votes": 77,
+        "academic_percentage": 33.8,
+        "cca_percentage": 8.7,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Sumayya Binth Hashim Hussain",
+        "votes": 49,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Hawwa Mishka Ali",
+        "votes": 43,
+        "academic_percentage": 39.2,
+        "cca_percentage": 10.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Mariyam Ramsha Abdulla Nash-Ath",
+        "votes": 27,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Aishath Ainee Anil",
+        "votes": 17,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Aishath Naura Ibrahim",
+        "votes": 16,
+        "academic_percentage": 35.4,
+        "cca_percentage": 12.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Aminath Laana Binth Ismail Riza",
+        "votes": 14,
+        "academic_percentage": 20.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Mariyam Aanaa Binthi Ali",
+        "votes": 13,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      }
+    ],
+    "Deputy School Captain (Boys)": [
+      {
+        "name": "Adam Ahyaan Thollath",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Mendel"
+      }
+    ],
+    "School Activities Captain": [
+      {
+        "name": "Aishath Eshal Ahmed",
+        "votes": 52,
+        "academic_percentage": 33.8,
+        "cca_percentage": 8.7,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Sumayya Binth Hashim Hussain",
+        "votes": 43,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Hawwa Mishka Ali",
+        "votes": 39,
+        "academic_percentage": 39.2,
+        "cca_percentage": 10.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Aishath Rifasha Naushad",
+        "votes": 33,
+        "academic_percentage": 32.1,
+        "cca_percentage": 10.0,
+        "class": "11 Smith"
+      },
+      {
+        "name": "Mariyam Ramsha Abdulla Nash-Ath",
+        "votes": 26,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Aishath Naura Ibrahim",
+        "votes": 17,
+        "academic_percentage": 35.4,
+        "cca_percentage": 12.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Aminath Laana Binth Ismail Riza",
+        "votes": 17,
+        "academic_percentage": 20.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Aishath Luyoon Hussain Moosa",
+        "votes": 16,
+        "academic_percentage": 30.0,
+        "cca_percentage": 8.7,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Mariyam Aanaa Binthi Ali",
+        "votes": 13,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Adam Ahyaan Thollath",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Mendel"
+      }
+    ],
+    "School Deputy Activities Captain (Boys)": [
+      {
+        "name": "Adam Ahyaan Thollath",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Ahmed Aajil Mohamed Fayaz",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "12 Yunus"
+      }
+    ],
+    "School Deputy Activities Captain (Girls)": [
+      {
+        "name": "Aishath Eshal Ahmed",
+        "votes": 51,
+        "academic_percentage": 33.8,
+        "cca_percentage": 8.7,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Hawwa Mishka Ali",
+        "votes": 48,
+        "academic_percentage": 39.2,
+        "cca_percentage": 10.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Sumayya Binth Hashim Hussain",
+        "votes": 43,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Mariyam Ramsha Abdulla Nash-Ath",
+        "votes": 25,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Aishath Rifasha Naushad",
+        "votes": 21,
+        "academic_percentage": 32.1,
+        "cca_percentage": 10.0,
+        "class": "11 Smith"
+      },
+      {
+        "name": "Aishath Ainee Anil",
+        "votes": 17,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Aishath Luyoon Hussain Moosa",
+        "votes": 16,
+        "academic_percentage": 30.0,
+        "cca_percentage": 8.7,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Aminath Laana Binth Ismail Riza",
+        "votes": 14,
+        "academic_percentage": 20.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Mariyam Aanaa Binthi Ali",
+        "votes": 13,
+        "academic_percentage": 30.0,
+        "cca_percentage": 12.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Mariyam Malaak Adam Saeed",
+        "votes": 8,
+        "academic_percentage": 30.0,
+        "cca_percentage": 10.0,
+        "class": "10 Curie"
+      }
+    ],
+    "Bodaavah House Captain": [
+      {
+        "name": "Fathimath Zeek Binth Ahmed Hussain",
+        "votes": 19,
+        "academic_percentage": 20.0,
+        "cca_percentage": 18.0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Aishath Nishya Shakeeb",
+        "votes": 16,
+        "academic_percentage": 20.0,
+        "cca_percentage": 18.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Aishath Ainee Anil",
+        "votes": 13,
+        "academic_percentage": 30.0,
+        "cca_percentage": 18.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Mariyam Malaak Adam Saeed",
+        "votes": 11,
+        "academic_percentage": 30.0,
+        "cca_percentage": 18.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Laiba Ahmed Nizam",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": ""
+      },
+      {
+        "name": "Ahmed Aajil Mohamed Fayaz",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": ""
+      }
+    ],
+    "Bodaavah House Deputy Captain": [
+      {
+        "name": "Mariyam Malaak Adam Saeed",
+        "votes": 16,
+        "academic_percentage": 30.0,
+        "cca_percentage": 15.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Fathimath Zeek Binth Ahmed Hussain",
+        "votes": 14,
+        "academic_percentage": 20.0,
+        "cca_percentage": 15.0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Aishath Nishya Shakeeb",
+        "votes": 11,
+        "academic_percentage": 20.0,
+        "cca_percentage": 10.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Aisha Anjal Anees",
+        "votes": 9,
+        "academic_percentage": 30.0,
+        "cca_percentage": 16.0,
+        "class": "9 Galileo"
+      },
+      {
+        "name": "Fathimath Zakaa Abdul Gayyoom",
+        "votes": 8,
+        "academic_percentage": 15.0,
+        "cca_percentage": 15.0,
+        "class": "9 Galileo"
+      },
+      {
+        "name": "Aishath Ainee Anil",
+        "votes": 1,
+        "academic_percentage": 30.0,
+        "cca_percentage": 18.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Laiba Ahmed Nizam",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Yuly Sobah Solih",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "9 Hodgkin"
+      }
+    ],
+    "Maadhandu House Captain": [
+      {
+        "name": "Ismail Ibshaar Shafeeq",
+        "votes": 19,
+        "academic_percentage": 15.0,
+        "cca_percentage": 13.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Mariyam Aanaa Binthi Ali",
+        "votes": 11,
+        "academic_percentage": 30.0,
+        "cca_percentage": 18.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Mariyam Luyoona Hussain",
+        "votes": 8,
+        "academic_percentage": 30.0,
+        "cca_percentage": 15.0,
+        "class": "12 Yunus"
+      },
+      {
+        "name": "Eashal Khan Adam",
+        "votes": 7,
+        "academic_percentage": 20.0,
+        "cca_percentage": 13.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Aishath Imsha Easa",
+        "votes": 6,
+        "academic_percentage": 0.0,
+        "cca_percentage": 15.0,
+        "class": "12 Newton"
+      },
+      {
+        "name": "Aishath Rifasha Naushad",
+        "votes": 5,
+        "academic_percentage": 25.0,
+        "cca_percentage": 15.0,
+        "class": "11 Smith"
+      },
+      {
+        "name": "Fathimath Naia Naushad",
+        "votes": 5,
+        "academic_percentage": 20.0,
+        "cca_percentage": 15.0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Aishath Manha Hashim Hussain",
+        "votes": 4,
+        "academic_percentage": 15.0,
+        "cca_percentage": 18.0,
+        "class": "12 Yunus"
+      },
+      {
+        "name": "Aishath Maisoon Khaleel",
+        "votes": 3,
+        "academic_percentage": 0.0,
+        "cca_percentage": 15.0,
+        "class": "12 Yunus"
+      },
+      {
+        "name": "Sumayya Binth Hashim Hussain",
+        "votes": 2,
+        "academic_percentage": 30.0,
+        "cca_percentage": 18.0,
+        "class": "10 Mendel"
+      }
+    ],
+    "Maadhandu House Deputy Captain": [
+      {
+        "name": "Ismail Ibshaar Shafeeq",
+        "votes": 16,
+        "academic_percentage": 15.0,
+        "cca_percentage": 13.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Maryam Zalkha Moosa",
+        "votes": 10,
+        "academic_percentage": 30.0,
+        "cca_percentage": 18.0,
+        "class": "9 Gates"
+      },
+      {
+        "name": "Livaa Ahmed Shamoon",
+        "votes": 9,
+        "academic_percentage": 30.0,
+        "cca_percentage": 22.0,
+        "class": "9 Galileo"
+      },
+      {
+        "name": "Fathimath Naia Naushad",
+        "votes": 7,
+        "academic_percentage": 20.0,
+        "cca_percentage": 15.0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Aishath Manha Hashim Hussain",
+        "votes": 7,
+        "academic_percentage": 15.0,
+        "cca_percentage": 18.0,
+        "class": "12 Yunus"
+      },
+      {
+        "name": "Eashal Khan Adam",
+        "votes": 7,
+        "academic_percentage": 20.0,
+        "cca_percentage": 13.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Mariyam Aanaa Binthi Ali",
+        "votes": 4,
+        "academic_percentage": 30.0,
+        "cca_percentage": 18.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Aishath Imsha Easa",
+        "votes": 4,
+        "academic_percentage": 0.0,
+        "cca_percentage": 15.0,
+        "class": "12 Newton"
+      },
+      {
+        "name": "Sumayya Binth Hashim Hussain",
+        "votes": 2,
+        "academic_percentage": 30.0,
+        "cca_percentage": 18.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Maryam Zoha Adam",
+        "votes": 1,
+        "academic_percentage": 25.0,
+        "cca_percentage": 15.0,
+        "class": "9 Hodgkin"
+      },
+      {
+        "name": "Aishath Rifasha Naushad",
+        "votes": 1,
+        "academic_percentage": 25.0,
+        "cca_percentage": 15.0,
+        "class": "11 Smith"
+      },
+      {
+        "name": "Aishath Azha Binthu Ahmed Riza",
+        "votes": 1,
+        "academic_percentage": 20.0,
+        "cca_percentage": 5.0,
+        "class": "9 Hodgkin"
+      }
+    ],
+    "Maaveyru House Captain": [
+      {
+        "name": "Aishath Leen Ahmed Lirar",
+        "votes": 20,
+        "academic_percentage": 15.0,
+        "cca_percentage": 13.0,
+        "class": "12 Newton"
+      },
+      {
+        "name": "Shiury Ikram Adam",
+        "votes": 16,
+        "academic_percentage": 25.0,
+        "cca_percentage": 22.0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Zaara Abdulla Nafiz",
+        "votes": 11,
+        "academic_percentage": 30.0,
+        "cca_percentage": 15.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Aminath Amshee Ahmed",
+        "votes": 8,
+        "academic_percentage": 25.0,
+        "cca_percentage": 15.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Hawwa Mishka Ali",
+        "votes": 7,
+        "academic_percentage": 30.0,
+        "cca_percentage": 15.0,
+        "class": "11 Einstein"
+      }
+    ],
+    "Maaveyru House Deputy Captain": [
+      {
+        "name": "Shiury Ikram Adam",
+        "votes": 25,
+        "academic_percentage": 25.0,
+        "cca_percentage": 22.0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Mohamed Zakai Thohir",
+        "votes": 21,
+        "academic_percentage": 30.0,
+        "cca_percentage": 15.0,
+        "class": "9 Hodgkin"
+      },
+      {
+        "name": "Aishath Izvaa Shifan",
+        "votes": 16,
+        "academic_percentage": 20.0,
+        "cca_percentage": 15.0,
+        "class": "9 Galileo"
+      },
+      {
+        "name": "Looth Bin Ibrahim Mahmood",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "9 Hodgkin"
+      }
+    ],
+    "Mumbaru House Captain": [
+      {
+        "name": "Ibrahim Hayyan Hamid",
+        "votes": 24,
+        "academic_percentage": 0.0,
+        "cca_percentage": 13.0,
+        "class": "12 Yunus"
+      },
+      {
+        "name": "Aishath Eshal Ahmed",
+        "votes": 16,
+        "academic_percentage": 30.0,
+        "cca_percentage": 13.0,
+        "class": "11 Einstein"
+      },
+      {
+        "name": "Aminath Laana Binth Ismail Riza",
+        "votes": 8,
+        "academic_percentage": 25.0,
+        "cca_percentage": 18.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Aishath Luyoon Hussain Moosa",
+        "votes": 6,
+        "academic_percentage": 30.0,
+        "cca_percentage": 13.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Afaa Abdulla Rasheed",
+        "votes": 5,
+        "academic_percentage": 25.0,
+        "cca_percentage": 13.0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Ainee Amir Mohamed",
+        "votes": 5,
+        "academic_percentage": 0.0,
+        "cca_percentage": 15.0,
+        "class": "12 Newton"
+      },
+      {
+        "name": "Mohamed Azeem",
+        "votes": 4,
+        "academic_percentage": 0.0,
+        "cca_percentage": 15.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Adam Ahyaan Thollath",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Mendel"
+      }
+    ],
+    "Mumbaru House Deputy Captain": [
+      {
+        "name": "Ibrahim Hayyan Hamid",
+        "votes": 20,
+        "academic_percentage": 0.0,
+        "cca_percentage": 13.0,
+        "class": "12 Yunus"
+      },
+      {
+        "name": "Aminath Laana Binth Ismail Riza",
+        "votes": 13,
+        "academic_percentage": 25.0,
+        "cca_percentage": 18.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Mohamed Azeem",
+        "votes": 10,
+        "academic_percentage": 0.0,
+        "cca_percentage": 15.0,
+        "class": "10 Mendel"
+      },
+      {
+        "name": "Aishath Luyoon Hussain Moosa",
+        "votes": 7,
+        "academic_percentage": 30.0,
+        "cca_percentage": 13.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Aminath Reesham Ibrahim",
+        "votes": 5,
+        "academic_percentage": 20.0,
+        "cca_percentage": 15.0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Shafna Suruhan Mohamed",
+        "votes": 4,
+        "academic_percentage": 25.0,
+        "cca_percentage": 15.0,
+        "class": "9 Galileo"
+      },
+      {
+        "name": "Laiha Ahmed Athif",
+        "votes": 4,
+        "academic_percentage": 25.0,
+        "cca_percentage": 13.0,
+        "class": "9 Hodgkin"
+      },
+      {
+        "name": "Yoosuf Bin Farhath",
+        "votes": 3,
+        "academic_percentage": 20.0,
+        "cca_percentage": 15.0,
+        "class": "9 Galileo"
+      },
+      {
+        "name": "Afaa Abdulla Rasheed",
+        "votes": 2,
+        "academic_percentage": 25.0,
+        "cca_percentage": 13.0,
+        "class": "10 Ford"
+      },
+      {
+        "name": "Aminath Aasha Ibrahim",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 13.0,
+        "class": "10 Curie"
+      }
+    ],
+    "President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Media Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Media Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Media Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Eco Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Eco Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Eco Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "English Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "English Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "English Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Health Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Health Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Health Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Islamee Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Islamee Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Islamee Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Maths Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Maths Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Maths Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Science Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Science Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Science Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Business Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Business Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Business Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Art Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Art Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Art Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Young Fishers Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Young Fishers Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Literary Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Literary Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Literary Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Fitness Club President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Fitness Club Vice President": [
+      {
+        "name": "Ula Rayyan Easa",
+        "votes": 0,
+        "academic_percentage": 0,
+        "cca_percentage": 0,
+        "class": "10 Ford"
+      }
+    ],
+    "Fitness Club Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ],
+    "Traffic Monitors Leader": [
+      {
+        "name": "Aminath Amshee Ahmed",
+        "votes": 21,
+        "academic_percentage": 25.0,
+        "cca_percentage": 15.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Aminath Laana Binth Ismail Riza",
+        "votes": 9,
+        "academic_percentage": 25.0,
+        "cca_percentage": 15.0,
+        "class": "10 Curie"
+      }
+    ],
+    "Traffic Monitors Deputy Leader": [
+      {
+        "name": "Aishath Izvaa Shifan",
+        "votes": 18,
+        "academic_percentage": 20.0,
+        "cca_percentage": 15.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 5,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      },
+      {
+        "name": "Aminath Laana Binth Ismail Riza",
+        "votes": 2,
+        "academic_percentage": 25.0,
+        "cca_percentage": 15.0,
+        "class": "10 Curie"
+      },
+      {
+        "name": "Fathimath Zakaa Abdul Gayyoom",
+        "votes": 5,
+        "academic_percentage": 15.0,
+        "cca_percentage": 15.0,
+        "class": "10 Curie"
+      }
+    ],
+    "Traffic Monitors Secretary": [
+      {
+        "name": "Aiza Ali Athif",
+        "votes": 0,
+        "academic_percentage": 0.0,
+        "cca_percentage": 5.0,
+        "class": "9 Gates"
+      }
+    ]
+  }
+}
